@@ -1,0 +1,13 @@
+{
+  "query": "external:hinh-dai-dien-1.jpg",
+  "dimensions": 951,
+  "spatial_glcm": "4x2",
+  "weight_per_descriptor": 0.125,
+  "mask_ratio": 0.2751611328125,
+  "mask_status": "ok",
+  "threshold": 245,
+  "excluded_id": null,
+  "query_ms": 292.06120036542416,
+  "load_ms": 1355.57989962399,
+  "glcm_fallback_blocks": 0
+}

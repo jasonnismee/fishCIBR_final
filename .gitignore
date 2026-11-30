@@ -1,0 +1,2 @@
+﻿Tracking "*.db"
+Tracking ".venv/\n__pycache__/\n*.pyc\n*.db-shm\n*.db-wal\n.env\noutputs/"

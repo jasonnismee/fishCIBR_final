@@ -1,0 +1,13 @@
+{
+  "query": "gallery:0334",
+  "dimensions": 951,
+  "spatial_glcm": "4x2",
+  "weight_per_descriptor": 0.125,
+  "mask_ratio": 0.278984375,
+  "mask_status": "ok",
+  "threshold": 250,
+  "excluded_id": "0334",
+  "query_ms": 28.02794499999095,
+  "load_ms": 318.05841999999984,
+  "glcm_fallback_blocks": null
+}

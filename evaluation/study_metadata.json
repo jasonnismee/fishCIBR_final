@@ -1,0 +1,115 @@
+{
+  "gallery_count": 1000,
+  "ratings": 445,
+  "query_ids": [
+    "0000",
+    "0042",
+    "0106",
+    "0187",
+    "0248",
+    "0334",
+    "0372",
+    "0481",
+    "0573",
+    "0634",
+    "0742",
+    "0851",
+    "0917",
+    "0964"
+  ],
+  "extra_unrated_ids": [
+    "0026",
+    "0078",
+    "0097",
+    "0118",
+    "0163",
+    "0173",
+    "0174",
+    "0280",
+    "0294",
+    "0340",
+    "0346",
+    "0355",
+    "0360",
+    "0448",
+    "0453",
+    "0460",
+    "0512",
+    "0599",
+    "0619",
+    "0626",
+    "0629",
+    "0641",
+    "0642",
+    "0654",
+    "0688",
+    "0705",
+    "0718",
+    "0747",
+    "0771",
+    "0809",
+    "0821",
+    "0822",
+    "0841",
+    "0884",
+    "0907",
+    "0952"
+  ],
+  "global_max_abs_difference_from_db": 0.0,
+  "fallback": {
+    "global": {
+      "blocks": 0,
+      "total_blocks": 8000
+    },
+    "2x1": {
+      "blocks": 0,
+      "total_blocks": 16000
+    },
+    "3x1": {
+      "blocks": 0,
+      "total_blocks": 24000
+    },
+    "3x2": {
+      "blocks": 0,
+      "total_blocks": 48000
+    },
+    "4x2": {
+      "blocks": 8,
+      "total_blocks": 64000
+    }
+  },
+  "grids_columns_rows": {
+    "global": [
+      1,
+      1
+    ],
+    "2x1": [
+      2,
+      1
+    ],
+    "3x1": [
+      3,
+      1
+    ],
+    "3x2": [
+      3,
+      2
+    ],
+    "4x2": [
+      4,
+      2
+    ]
+  },
+  "calibration_medians": {
+    "global": 1.0045154046890068,
+    "2x1": 1.0575993746553978,
+    "3x1": 1.0883349554470867,
+    "3x2": 1.1323020904499763,
+    "4x2": 1.1706741968334622
+  },
+  "min_pairs_per_region_offset": 16,
+  "fallback_rule": "Use same-offset global GLCM for region/offset with fewer than 16 valid within-region pairs.",
+  "human_note": "Judged pool only; unjudged not negative. Pairwise from 0334 only.",
+  "index_note": "Equal RGB, mask IoU, edge cosine proxy over whole gallery; query excluded. Not perceptual ground truth.",
+  "elapsed_seconds": 40.224835928999994
+}
